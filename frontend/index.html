@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhiloAgents - Chat with Historical Minds</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="title">PhiloAgents</h1>
+            <p class="subtitle">Converse with History's Greatest Minds</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Personality Selection -->
+            <aside class="sidebar">
+                <h2 class="sidebar-title">Choose Your Philosopher</h2>
+                <div id="personality-list" class="personality-list">
+                    <!-- Populated by JavaScript -->
+                </div>
+                
+                <div class="settings">
+                    <h3>LLM Provider</h3>
+                    <select id="llm-provider" class="select">
+                        <option value="groq">Groq (Llama 3.3 70B)</option>
+                        <option value="openai">OpenAI (GPT-4o-mini)</option>
+                        <option value="kimi">Kimi (Moonshot)</option>
+                        <option value="zai">Z.AI</option>
+                    </select>
+                </div>
+            </aside>
+
+            <!-- Chat Area -->
+            <section class="chat-section">
+                <div id="personality-info" class="personality-info">
+                    <div class="info-placeholder">
+                        <p>Select a philosopher to begin your conversation</p>
+                    </div>
+                </div>
+
+                <div id="chat-messages" class="chat-messages">
+                    <!-- Messages appear here -->
+                </div>
+
+                <form id="chat-form" class="chat-form">
+                    <input 
+                        type="text" 
+                        id="message-input" 
+                        class="message-input" 
+                        placeholder="Ask your question..."
+                        autocomplete="off"
+                        disabled
+                    >
+                    <button type="submit" id="send-btn" class="send-btn" disabled>
+                        <span>Send</span>
+                    </button>
+                </form>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>PhiloAgents &mdash; Educational AI Simulation</p>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
+
